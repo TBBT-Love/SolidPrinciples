@@ -1,0 +1,14 @@
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\InterfaceSegregationPrinciple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\InterfaceSegregationPrinciple.AssemblyInfoInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\InterfaceSegregationPrinciple.AssemblyInfo.cs
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\InterfaceSegregationPrinciple.csproj.CoreCompileInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\bin\Debug\net8.0\InterfaceSegregationPrinciple.exe
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\bin\Debug\net8.0\InterfaceSegregationPrinciple.deps.json
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\bin\Debug\net8.0\InterfaceSegregationPrinciple.runtimeconfig.json
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\bin\Debug\net8.0\InterfaceSegregationPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\bin\Debug\net8.0\InterfaceSegregationPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\InterfaceSegregationPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\refint\InterfaceSegregationPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\InterfaceSegregationPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\InterfaceSegregationPrinciple.genruntimeconfig.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\InterfaceSegregationPrinciple\obj\Debug\net8.0\ref\InterfaceSegregationPrinciple.dll

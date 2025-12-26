@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\indubala\\source\\repos\\solidprinciple\\dependencyinversionprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\indubala\\source\\repos\\solidprinciple\\dependencyinversionprinciple\\after\\notificationappafter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\after\\notificationappafter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\indubala\\source\\repos\\solidprinciple\\dependencyinversionprinciple\\after\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\after\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\indubala\\source\\repos\\solidprinciple\\dependencyinversionprinciple\\after\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\after\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\indubala\\source\\repos\\solidprinciple\\dependencyinversionprinciple\\after\\imessageinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\after\\imessageinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|c:\\users\\indubala\\source\\repos\\solidprinciple\\dependencyinversionprinciple\\before\\notificationapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1909C9A-A299-4C9D-ABAD-D6994FE138DE}|DependencyInversionPrinciple\\DependencyInversionPrinciple.csproj|solutionrelative:dependencyinversionprinciple\\before\\notificationapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\Program.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\Program.cs",
+              "ToolTip": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\Program.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:52:17.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotificationAppAfter.cs",
+              "DocumentMoniker": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\NotificationAppAfter.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\After\\NotificationAppAfter.cs",
+              "ToolTip": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\NotificationAppAfter.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\After\\NotificationAppAfter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:07:32.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotificationApp.cs",
+              "DocumentMoniker": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\Before\\NotificationApp.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\Before\\NotificationApp.cs",
+              "ToolTip": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\Before\\NotificationApp.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\Before\\NotificationApp.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAjwBAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:06:02.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMessageInterface.cs",
+              "DocumentMoniker": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\IMessageInterface.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\After\\IMessageInterface.cs",
+              "ToolTip": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\IMessageInterface.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\After\\IMessageInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:05:19.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SMSService.cs",
+              "DocumentMoniker": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\SMSService.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\After\\SMSService.cs",
+              "ToolTip": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\SMSService.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\After\\SMSService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:04:28.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\EmailService.cs",
+              "RelativeDocumentMoniker": "DependencyInversionPrinciple\\After\\EmailService.cs",
+              "ToolTip": "C:\\Users\\InduBala\\source\\repos\\SolidPrinciple\\DependencyInversionPrinciple\\After\\EmailService.cs",
+              "RelativeToolTip": "DependencyInversionPrinciple\\After\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:04:04.387Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

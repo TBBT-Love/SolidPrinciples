@@ -1,0 +1,14 @@
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\bin\Debug\net8.0\Smart Home Automation System.exe
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\bin\Debug\net8.0\Smart Home Automation System.deps.json
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\bin\Debug\net8.0\Smart Home Automation System.runtimeconfig.json
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\bin\Debug\net8.0\Smart Home Automation System.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\bin\Debug\net8.0\Smart Home Automation System.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\Smart Home Automation System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\Smart Home Automation System.AssemblyInfoInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\Smart Home Automation System.AssemblyInfo.cs
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\Smart Home Automation System.csproj.CoreCompileInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\Smart Home Automation System.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\refint\Smart Home Automation System.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\Smart Home Automation System.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\Smart Home Automation System.genruntimeconfig.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\Smart Home Automation System\obj\Debug\net8.0\ref\Smart Home Automation System.dll

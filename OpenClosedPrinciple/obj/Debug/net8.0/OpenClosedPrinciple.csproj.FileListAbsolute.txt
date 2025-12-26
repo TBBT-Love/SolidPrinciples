@@ -1,0 +1,14 @@
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\OpenClosedPrinciple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\OpenClosedPrinciple.AssemblyInfoInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\OpenClosedPrinciple.AssemblyInfo.cs
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\OpenClosedPrinciple.csproj.CoreCompileInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\bin\Debug\net8.0\OpenClosedPrinciple.exe
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\bin\Debug\net8.0\OpenClosedPrinciple.deps.json
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\bin\Debug\net8.0\OpenClosedPrinciple.runtimeconfig.json
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\bin\Debug\net8.0\OpenClosedPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\bin\Debug\net8.0\OpenClosedPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\OpenClosedPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\refint\OpenClosedPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\OpenClosedPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\OpenClosedPrinciple.genruntimeconfig.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\OpenClosedPrinciple\obj\Debug\net8.0\ref\OpenClosedPrinciple.dll

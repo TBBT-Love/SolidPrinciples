@@ -1,0 +1,14 @@
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\NotificationService-SolidPrinciple.exe
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\NotificationService-SolidPrinciple.deps.json
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\NotificationService-SolidPrinciple.runtimeconfig.json
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\NotificationService-SolidPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\NotificationService-SolidPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\NotificationService-SolidPrinciple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\NotificationService-SolidPrinciple.AssemblyInfoInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\NotificationService-SolidPrinciple.AssemblyInfo.cs
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\NotificationService-SolidPrinciple.csproj.CoreCompileInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\NotificationService-SolidPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\refint\NotificationService-SolidPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\NotificationService-SolidPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\NotificationService-SolidPrinciple.genruntimeconfig.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\ref\NotificationService-SolidPrinciple.dll

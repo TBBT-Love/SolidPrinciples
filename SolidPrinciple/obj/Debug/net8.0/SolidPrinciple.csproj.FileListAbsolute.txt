@@ -1,0 +1,14 @@
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\SolidPrinciple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\SolidPrinciple.AssemblyInfoInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\SolidPrinciple.AssemblyInfo.cs
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\SolidPrinciple.csproj.CoreCompileInputs.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\SolidPrinciple.exe
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\SolidPrinciple.deps.json
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\SolidPrinciple.runtimeconfig.json
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\SolidPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\bin\Debug\net8.0\SolidPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\SolidPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\refint\SolidPrinciple.dll
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\SolidPrinciple.pdb
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\SolidPrinciple.genruntimeconfig.cache
+C:\Users\InduBala\source\repos\SolidPrinciple\SolidPrinciple\obj\Debug\net8.0\ref\SolidPrinciple.dll
